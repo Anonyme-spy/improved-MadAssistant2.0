@@ -1,0 +1,240 @@
+/* Navbar générale */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.95), rgba(255,255,255,0.8));
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    margin-bottom: 1230px;
+}
+
+.navbar:hover {
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    transform: translateY(-2px);
+}
+
+/* Partie gauche : logo + nom */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav-center {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: rgb(34, 27, 27);
+    font-size: 85%;
+    transition: color 0.3s;
+}
+
+
+.project-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7em;
+    font-weight: 700;
+    color: rgb(104, 56, 56);
+}
+
+/* Partie droite : icône et logo */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.param-icon {
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.param-icon:hover {
+    color: #809c85;
+}
+
+:root{
+  --radius: 28px;
+  --pad: 22px;
+  --text: #eef6ff;
+  --muted: #e9f1ffcc;
+  --shadow: 0 22px 50px rgba(8, 17, 33, .25);
+  --ring: 0 0 0 1px rgba(255,255,255,.18) inset;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(1200px 600px at 50% -150px, #ffffff, #f5f7fb 60%, #eef1f6 100%);
+  color:#0b1324;
+}
+
+.wrap{
+  max-width: 1100px;
+  margin: clamp(24px,6vh,60px) auto;
+  margin-top: 110px;
+  padding: 0 18px;
+}
+
+.cards{
+  margin-top: 120px;
+  display:grid;
+  grid-template-columns: repeat(3, minmax(180px,1fr)); /* 3 cartes Santé */
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: stretch;
+
+}
+
+.card{
+  margin-top: 120px;
+  position:relative;
+  border-radius: var(--radius);
+  padding: var(--pad);
+  height: 220px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  gap:14px;
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transform: translateZ(0);
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+  overflow:hidden;
+  isolation:isolate;
+}
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 26px 60px rgba(8,17,33,.33);
+  filter: saturate(1.05);
+}
+
+.card::before{
+  content:"";
+  position:absolute; inset:0;
+  border-radius: inherit;
+  background:
+    radial-gradient(110% 70% at 18% 0%, rgba(255,255,255,.75), rgba(255,255,255,.25) 35%, transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,.18), transparent 45%);
+  mix-blend-mode: soft-light;
+  pointer-events:none;
+  z-index:0;
+}
+.card::after{
+  content:"";
+  position:absolute; inset:0;
+  border-radius: inherit;
+  box-shadow: var(--ring);
+  pointer-events:none;
+  z-index:0;
+}
+
+.icon img {
+  width: 100%;           /* même taille que ton SVG */
+  height: auto;
+  justify-content: center;
+  object-fit: contain;   /* garde les proportions de l'image */
+  display: block;
+  margin: 0 auto;
+}
+
+.icon{
+  width:60px; 
+  height: 60px;
+  border-radius:16px;
+  display:flex;
+  justify-content: center;
+  align-items: center; 
+  place-items:center;
+  box-shadow: 0 8px 18px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.25);
+  position:relative; 
+  z-index:1;
+}
+.title{
+  font-weight:800; 
+  letter-spacing:.2px; 
+  line-height:1.1;
+  font-size:20px; 
+  margin:6px 0 0;
+  position:relative; 
+  z-index:1;
+}
+.muted{
+  font-size:13px; 
+  line-height:1.45; 
+  color: var(--muted);
+  margin:0; 
+  position:relative; 
+  z-index:1;
+}
+
+.retour img{
+   margin-left: 10px ;
+  width: 20px;
+  height: 20px;
+}
+
+/* Dégradés cartes Santé */
+.c1{ background: linear-gradient(180deg, #cc1120 0%, #790b0b 100%); } /* Ambulance */
+.c2{ background: linear-gradient(180deg, #2a9d8f 0%, #21867a 100%); } /* Pharmacie */
+.c3{ background: linear-gradient(180deg, #264653 0%, #1b3a4b 100%); } /* Médecin */
+.c4{ background: linear-gradient(180deg, #1b7969 0%, #23557e 100%); }
+.c5 { background: linear-gradient(180deg, #bb80ac 0%, #b9136e 100%); } 
+.c6 { background: linear-gradient(180deg, #87CEFA 0%, #4682B4 100%); }
+
+/* Dégradés icônes Santé */
+.i1{ background: radial-gradient(80% 80% at 30% 20%, #ff7f7f 0%, #e63946 60%, #b71c1c 100%); } /* Ambulance */
+.i2{ background: radial-gradient(80% 80% at 30% 20%, #3fc1c9 0%, #2a9d8f 60%, #1f7e74 100%); } /* Pharmacie */
+.i3{ background: radial-gradient(80% 80% at 30% 20%, #4a6572 0%, #264653 60%, #1b3a4b 100%); } /* Médecin */
+.i4{ background: radial-gradient(80% 80% at 30% 20%, #dfe7e9 0%, #f2f7f7 60%, #f6f8fa 100%); }
+.i5{ background: radial-gradient(80% 80% at 30% 20%, #fc559a 0%, #ff00aa 60%, #f83bb0 100%); }
+.i6{ background: radial-gradient(80% 80% at 30% 20%, #B0E0E6 0%, #d7e6f0 60%, #c6ced4 100%); }
+
+@media (max-width: 1050px){ 
+    .cards{ grid-template-columns: repeat(2, minmax(180px,1fr)); } }
+@media (max-width: 720px){ 
+    .cards{ grid-template-columns: 1fr; } }
+@media (max-width: 480px){
+    .card{ height: 200px; }}
+@media (max-width: 1050px){ 
+    .cards{ grid-template-columns: repeat(2, minmax(180px,1fr)); } }
+@media (max-width: 720px){ 
+    .cards{ grid-template-columns: 1fr; } }
+@media (max-width: 480px){
+    .card{ height: 200px; }
+}
+
+
+/* Responsive : tu peux cacher certains éléments si nécessaire */
+@media (max-width: 900px) {
+    /* Exemple : cacher certaines parties sur mobile */
+}
+
+ .retour {
+        margin-top: 120px;
+        position: fixed;
+        color: #555252;
+        padding: 10px 15px;
+        border-radius: 8px;
+        font-weight: bold;
+        text-decoration: none;
+  }

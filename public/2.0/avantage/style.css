@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.avantage-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #99e7fa 0%,#aeefff,#91a5fc 50%, #4969f9 100%);
+
+
+
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+.avantage-image {
+    flex: 1;
+    text-align: center;
+}
+
+.avantage-image img {
+    max-width: 1000px;
+    height: 600px;
+    border-radius: 20px;
+
+}
+
+.avantage-texte {
+    flex: 1;
+    max-width: 500px;
+    padding: 20px;
+    margin-right: 120px;
+}
+
+.avantage-texte h2 {
+    font-size: 2rem;
+    color: #1f2d3d;
+}
+
+.avantage-texte p {
+    font-size: 1.1rem;
+    color: #333;
+    margin: 15px 0;
+}
+
+.avantage-texte ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.avantage-texte li {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #ffeecf;
+    color: #1f2d3d;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffd88a;
+}

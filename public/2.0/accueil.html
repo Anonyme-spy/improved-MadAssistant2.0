@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/madassistant.png">
+</head>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="img/madassistant.png" alt="logo Madassistant"class="logo">
+            <span class="project-name">MadAssistant</span>
+        </div>
+
+        <ul class="nav-center">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#option">Sections</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#avantages">Avantages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+           
+
+            <img src="img/ispm.png" alt="logo ispm"class="logo">
+        </div>
+    </nav>
+
+<body>
+    <script>
+    let currentSection = 0;
+    const sections = document.querySelectorAll("section");
+    let isScrolling = false; // bloque pendant l'animation
+    const delay = 800; // délai en ms entre deux scrolls
+    const threshold = 40; // seuil minimal du delta pour déclencher un scroll
+
+    window.addEventListener("wheel", (e) => {
+        if (isScrolling) return; // empêche double déclenchement
+        if (Math.abs(e.deltaY) < threshold) return; // ignore petits mouvements
+
+        isScrolling = true; // active le blocage
+
+        if (e.deltaY > 0 && currentSection < sections.length - 1) {
+            currentSection++;
+        } else if (e.deltaY < 0 && currentSection > 0) {
+            currentSection--;
+        }
+
+        sections[currentSection].scrollIntoView({ behavior: "smooth" });
+
+        setTimeout(() => {
+            isScrolling = false; // réactive après le délai
+        }, delay);
+    }, { passive: false });
+    </script>
+
+    <header class="main-header">
+    <section id="accueil" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>BIENVENUE SUR MADASSISTANT</h1>
+                      <p>"Votre assistant numérique pour tous les services d'urgence à Madagascar"</p>
+                <a href="#" class="btn">Acceder a l'application <i class="fas fa-info-circle"></i></a>
+            </div>
+        </div>
+    </section>
+    </header>
+
+     <section id="option" class="welcome">
+        <div class="values">
+            <h2>ASSISTANCE NUMÉRIQUE MADASSISTANT</h2>
+            <p>Accédez rapidement aux numéros et informations essentielles</p>
+        </div>
+
+      <div class="services-section">
+         <p class="cards-description"> Balayez vers la droite pour voir toutes les options  <i class="fas fa-long-arrow-alt-right"></i></p>  
+            <div class="services-cards">
+            
+            <div class="card">
+                <a href="sante.html" class="card">
+                    <img src="img/sante.jpg" alt="sante">
+                        <h3>SANTÉ</h3>
+                         <p>Contactez les services de santé rapidement.</p>
+                </a>
+                
+            </div>
+
+            <div class="card">
+                <a href="pompier.html" class="card">
+                    <img src="img/feu.jpg" alt="incendie">
+                         <h3>INCENDIE</h3>
+                          <p><br>Accédez rapidement aux pompiers.</p>
+    
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="securite.html" class="card">
+                    <img src="img/securite.jpg" alt="securite">
+                        <h3>SÉCURITÉ</h3>
+                        <p><br>Appelez les forces de l'ordre.</p>
+                </a>
+             </div>
+
+             <div class="card">
+                <a href="justice.html" class="card">
+                    <img src="img/justice.jpg" alt="balance">
+                    <h3>CONSEILS JURIDIQUE</h3>
+                    <p><br>Obtenez des protections juridiques.</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="educ.html" class="card">
+                    <img src="img/educ.jpg" alt="Marketing Analysis">
+                    <h3>ÉTUDES & FORMATIONS</h3>
+                    <p>Accéder à des services éducatifs facilement.</p>
+                </a>
+            </div>
+
+             <div class="card">
+                <a href="publics.html" class="card">
+                    <img src="img/publics.jpg" alt="Financial Planning">
+                    <h3>SERVICES PUBLICS</h3>
+                    <p>Utilisez les services publics de votre commune.</p>
+                </a>
+             </div>
+
+            <div class="card">
+                <a href="immobilier.html" class="card"> 
+                    <img src="img/maison.jpg" alt="Financial Planning">
+                    <h3>IMMOBILIER</h3>
+                    <p>Contacter des professionnels pour trouver ou louer un logement</p>
+                </a>
+             </div>
+        </div>
+    </div>
+             
+    </section>
+
+    <section id="apropos" class="about">
+        <div class="info">
+             <h1> MadAsssitant est quoi ? </h1>
+        </div>
+        <div class="paraph">
+            <div class="paragraphe">
+                <p>Madassistant est un site web conçu pour centraliser et simplifier l'accès aux services d'urgences  et contacts utiles à Madagascar.</p>
+                <p>Il permet à tous, de retrouver rapidement des informations grâce à une interface claire, moderne et compatible avec tous les appareils </p>
+            </div>
+            <div class="translate">
+                <img src="img/madassistant.png" alt="image1" class=" rotation result1"  height="400px">
+                <img src="img/ispm.png" alt="image2" class=" rotation result2">
+            </div>
+        </div>
+        <a href="#" class="btn" id="cta-btn"> Ajouter l'application →</a>
+        
+    </section>
+
+    <section id="avantages">
+        <div class="avantage-image">
+            <img src="img/telephone-removebg-preview.png" alt="telephone Madassistant">
+        </div>
+        <div class="avantage-texte">
+            <h2>Pourquoi choisir Madassistant ?</h2>
+            <p>
+                Avec Madassistant, facilitez vos démarches et gagnez du temps. 
+                Notre outil intuitif vous accompagne dans la gestion et l’optimisation de vos tâches.
+            </p>
+            <ul>
+                <li>Gain de temps et d’efficacité</li>
+                <li>Interface simple et intuitive</li>
+                <li>Données sécurisées et protégées</li>
+            </ul>
+            <a href="#" class="btn" id="cta-btn">Découvrir l'application →</a>
+        </div>
+    </section>
+
+      <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>À propos</h3>
+          <p>
+            Nous offrons des services de qualité et nous
+            sommes toujours là pour vous aider.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>
+            <i class="fas fa-phone"></i> +261 38 151 92
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i>
+            madassistant13@gmail.com
+          </p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> Antsobolo
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Suivez-nous</h3>
+          <div class="social-icons">
+            <a href=""><img src="img/instagram_4494488.png" alt=""></a>
+            <a href=""><img src="img/facebook_11378948.png" alt=""></a>
+            <a href=""><img src="img/twitter_5968830.png" alt=""></a>
+            <a href=""><img src="img/whatsapp_4494494.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Notre Site. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+</body>
+</html>

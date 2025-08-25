@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Conseils Juridiques au Public</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    /* Navbar générale */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.95), rgba(255,255,255,0.8));
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.navbar:hover {
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    transform: translateY(-2px);
+}
+
+/* Partie gauche : logo + nom */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+  margin-right: 60px;
+  height: 60px;
+}
+
+.nav-center {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: rgb(34, 27, 27);
+    font-size: 85%;
+    transition: color 0.3s;
+}
+
+
+.project-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7em;
+    font-weight: 700;
+    color: rgb(104, 56, 56);
+}
+
+/* Partie droite : icône et logo */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar li{
+  list-style: none;
+}
+
+
+    .header {
+      margin-top: 40px;
+      background: linear-gradient(135deg, #006d77, #83c5be);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin-bottom: 12px;
+      margin-top:  40px;
+      font-size: 2.5em;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 25px;
+      margin-bottom: 30px;
+      transition: transform 0.2s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-3px);
+    }
+
+    .section h2 {
+
+      margin-bottom: 10px;
+      margin-top: 0;
+      color: #006d77;
+      font-size: 1.4em;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .section ul li {
+      margin-bottom: 8px;
+      font-size: 0.95em;
+    }
+
+    footer {
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .social-icons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-left: 35vh;
+        align-items: center;
+      }
+
+      .social-icons a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background: #007bff;
+        color: #fff;
+        text-align: center;
+        line-height: 40px;
+        border-radius: 50%;
+        transition: background 0.3s ease;
+        
+      }
+
+      .social-icons a:hover {
+        background: #0056b3;
+      }
+
+.social-icons img{
+    height: 40px;
+    width: 40px;
+
+}
+ 
+  </style>
+</head>
+<body>
+      <!-- Navbar Santé -->
+      <nav class="navbar">
+        <div class="nav-left">
+            <img src="img/madassistant.png" alt="logo Madassistant" class="logo">
+            <span class="project-name">Conseille MadAssistant</span>
+        </div>
+          <li><a href="police.html">Force de l'ordre</a></li>
+          <li><a href="surveillance.html">Surveillances & Technologie</a></li>
+          <li><a href="preventions.html">Prevention & Conseils</a></li>
+        <div class="nav-right">
+            <i class="fas fa-cog param-icon"></i>
+            <img src="img/ispm.png" alt="logo ispm" class="logo">
+        </div>
+        <div class="retour">
+        <a href="javascript:history.back()"><img src="img/retour.png" alt=""> </a>
+      </div>
+    </nav>
+
+  <div class="header">
+    <h1>📑 Pour plus de securité</h1>
+    <p>Pour une securité a tout moment et n'importe où </p>
+  </div>
+
+  <div class="container">
+
+    <div class="section">
+      <h2>Zone à vigilence</h2>
+      <ul>
+        <li>Marché d'Analakely,Behoririka </li>
+        <li>Avenue de l'Indépendance</li>
+        <li>Gare de Soarano , Andravohangy</li>
+        <li>Anjanahary , Météo </li>
+        <li>Anosibe , Andavamaba , Isotry</li>
+      </ul>
+      <p>Evitez les déplacements de nuits à pieds ,surtout dans les quartiers peu éclairés</p>
+    </div>
+
+    <div class="section">
+      <h2>Objets de valeur</h2>
+      <ul>
+        <li>Ne pas exhiber de bijoux , téléphone ou argent en Public</li>
+        <li>Toujour garder ses affaires sur soi (sacc fermé , devant soi)</li>
+        <li>Limité la somme d'argent liquide transportée</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Transports</h2>
+      <ul>
+        <li>Privilégier les taxi officiels ou recommandés par hôtels/contacts de confiances</li>
+        <li>Evitez les Transports Publics bondés(risque élevé de pickpocket)</li>
+        <li>Evitez de circuler seul la nuit</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>securité du logements</h2>
+      <ul>
+        <li>choisir un logement avec serrures solides , eventuellement gardiennage</li>
+        <li>Ne pas laisser d'objets visibles depuis les fenêtres</li>
+        <li>Fermer portes et fenêtres même en cas d'absence courte </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Numero verts disponibles à Madagascar</h2>
+      <ul>
+        <li>Police : 17</li>
+        <li>Pompiers: 18</li>
+        <li>SAMU: 14</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Preparations et vigilance</h2>
+      <ul>
+        <li>Restez informé via les médias locaux</li>
+        <li>Avoir une liste de contact fiable (amis , famille , ambassade/consulat)</li>
+        <li>Préparer un plan de réaction rapide en cas d'incident</li>
+        <li>Frais de timbre</li>
+      </ul>
+    </div>
+
+    
+  </div>
+
+   <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>À propos</h3>
+          <p>
+            Nous offrons des services de qualité et nous
+            sommes toujours là pour vous aider.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>
+            <i class="fas fa-phone"></i> +261 38 151 92
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i>
+            madassistant13@gmail.com
+          </p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> Antsobolo
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Suivez-nous</h3>
+          <div class="social-icons">
+            <a href=""><img src="img/instagram_4494488.png" alt=""></a>
+            <a href=""><img src="img/facebook_11378948.png" alt=""></a>
+            <a href=""><img src="img/twitter_5968830.png" alt=""></a>
+            <a href=""><img src="img/whatsapp_4494494.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Notre Site. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+
+</body>
+</html>

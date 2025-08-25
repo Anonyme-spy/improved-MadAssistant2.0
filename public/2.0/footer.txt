@@ -1,0 +1,15 @@
+  html :
+
+ <footer class="descision">
+        <div class="footer-desc">
+            <a href=""><span class="material-icons">facebook</span></a>
+            <a href=""><span class="material-icons">x</span></a>
+            <a href=""><span class="material-icons">photo_camera</span></a>
+            <a href=""><span class="google-account">madassistant13@gmail.com</span></a>
+        </div>
+        <div class="footer-copy">
+            <li><a href="">Termes & Conditions</a></li>
+            <li><a href="">Poitique de confidentialité</a></li>
+             &copy;2025 -MadAssistant 
+        </div>
+    </footer>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Magistrats à Madagascar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #264653, #2a9d8f);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-top: 100px;
+      font-size: 2.5em;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      color: #2a9d8f;
+      font-size: 1.3em;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-size: 0.95em;
+    }
+
+    footer {
+      background-color: #264653;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Navbar générale */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.95), rgba(255,255,255,0.8));
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.navbar:hover {
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    transform: translateY(-2px);
+}
+
+/* Partie gauche : logo + nom */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav-center {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: rgb(34, 27, 27);
+    font-size: 85%;
+    transition: color 0.3s;
+}
+
+
+.project-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7em;
+    font-weight: 700;
+    color: rgb(104, 56, 56);
+}
+
+/* Partie droite : icône et logo */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.param-icon {
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.param-icon:hover {
+    color: #809c85;
+}
+
+:root{
+  --radius: 28px;
+  --pad: 22px;
+  --text: #eef6ff;
+  --muted: #e9f1ffcc;
+  --shadow: 0 22px 50px rgba(8, 17, 33, .25);
+  --ring: 0 0 0 1px rgba(255,255,255,.18) inset;
+}
+
+
+    .social-icons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-left: 4vh;
+        align-items: center;
+      }
+
+      .social-icons a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background: #007bff;
+        color: #fff;
+        text-align: center;
+        line-height: 40px;
+        border-radius: 50%;
+        transition: background 0.3s ease;
+        
+      }
+
+      .social-icons a:hover {
+        background: #0056b3;
+      }
+
+.social-icons img{
+    height: 40px;
+    width: 40px;
+
+}
+ .footer-bottom {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 14px;
+        border-top: 1px solid #444;
+        padding-top: 10px;
+}
+
+  footer {
+        text-align: center;
+        background: #222;
+        color: #fff;
+        padding: 40px 20px 20px;
+        margin-top: 50px;
+      }
+
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .footer-section {
+        flex: 1;
+        min-width: 250px;
+      }
+
+      .footer-section h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #007bff;
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+
+      .footer-section p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 5px 0;
+      }
+  </style>
+</head>
+<body>
+  <!-- Navbar Santé -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="img/madassistant.png" alt="logo Madassistant" class="logo">
+            <span class="project-name">Juridiction MadAssistant</span>
+        </div>
+
+         <ul class="nav-center">
+          <li><a href="transport.html">Transport</a></li>
+          <li><a href="pharmacie.html">JIRAMA</a></li>
+          <li><a href="medecin.html">Operateurs telecoms</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <i class="fas fa-cog param-icon"></i>
+            <img src="img/ispm.png" alt="logo ispm" class="logo">
+        </div>
+        <div class="retour">
+        <a href="javascript:history.back()">Retour</a>
+      </div>
+    </nav>
+  <header>
+    <h1>JIRAMA à Madagascar</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>JIRAMA Tanjombato</h2>
+      <strong>Localisation :</strong>Tongarivo ,Tanjombato, Antananarivo
+      <p>📞 020 22 477 18</p>
+    </div>
+    <div class="card">
+      <h2>JIRAMA Mandroseza</h2>
+      <strong>Localisation :</strong>Mandroseza,Antananarivo
+      <p>📞 020 22 660 31</p>
+    </div>
+    <div class="card">
+      <h2>JIRAMA Anosizato</h2>
+      <strong>Localisation :</strong>Anosizato,Antananarivo
+      <p>📞 +261 32 02 00 936</p>
+    </div>
+    <div class="card">
+      <h2>JIRAMA Andavamamba</h2>
+      <strong>Localisation :</strong>Andavamamba,Antananarivo
+      <p>📞 +261 32 02 00 936</p>
+    </div>
+    <div class="card">
+      <h2>JIRAMA Andrefan'Ambohijanahary</h2>
+      <strong>Localisation :</strong>Ampefiloha, Antananarivo
+      <p>📞 020 22 235 45</p>
+    </div>
+    <div class="card">
+      <h2>Randrianarisoa Tiana</h2>
+      <p>Magistrat au Tribunal Administratif</p>
+      <p>📞 020 22 210 30</p>
+    </div>
+    <div class="card">
+      <h2>Ratsimbazafy Zo</h2>
+      <p>Magistrat au Tribunal Financier</p>
+      <p>📞 020 22 210 30</p>
+    </div>
+    
+
+
+    <h2>Agence JIRAMA</h2>
+    <div class="card">
+      <h2>JIRAMA Analamahitsy</h2>
+      <strong>Localisation :</strong>Analamahitsy,Antananarivo
+      <p>📞 020 22 492 65</p>
+    </div>
+    <div class="card">
+      <h2>JIRAMA Ambatonakanga</h2>
+      <strong>Localisation :</strong>Ambatonakanga,Antananarivo
+      <p>📞 020 22 384 93</p>
+    </div>
+    <div class="card">
+      <h2>Siege (DG)</h2>
+      <strong>Localisation :</strong>Rainandriamampandry,Antananarivo
+      <p>📞 020 22 200 31</p>
+    </div>
+  </div>
+
+  <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>À propos</h3>
+          <p>
+            Nous offrons des services de qualité et nous
+            sommes toujours là pour vous aider.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>
+            <i class="fas fa-phone"></i> +261 38 151 92
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i>
+            madassistant13@gmail.com
+          </p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> Antsobolo
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Suivez-nous</h3>
+          <div class="social-icons">
+            <a href=""><img src="img/instagram_4494488.png" alt=""></a>
+            <a href=""><img src="img/facebook_11378948.png" alt=""></a>
+            <a href=""><img src="img/twitter_5968830.png" alt=""></a>
+            <a href=""><img src="img/whatsapp_4494494.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Notre Site. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+
+
+body{
+    margin: 0;
+    background: linear-gradient(90deg,#F8E1E7, #E7A6B8, #C67BA0 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    line-height: 1.6;
+}
+
+
+.Apropos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 80px;
+    column-gap: 40px;
+}
+
+.paragraphe{
+    margin-top: 120px;
+    flex: 1;
+    max-width: 55%;
+    margin-left: 70px;
+    margin-right: 10px;
+}
+
+.translate{
+    margin-left: 5px;
+    flex-direction: column;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    perspective: 1000px; /* profondeur 3D */
+}
+ 
+.translate img{
+    height: 300px;
+    width: 300px;
+}
+
+.rotation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    transform-style: preserve-3d;
+    opacity: 0; /* invisible par défaut */
+}
+  
+.result1 {
+    animation: showRotate 8s linear infinite;
+}
+  
+.result2 {
+    animation: showRotate 8s linear infinite;
+    animation-delay: 4s; /* commence après image1 */
+}
+  
+@keyframes showRotate {
+    0% {
+      opacity: 0;
+      transform: rotateY(90deg);
+    }
+    10% {
+      opacity: 1;
+      transform: rotateY(0deg);
+    }
+    40% {
+      opacity: 1;
+      transform: rotateY(0deg);
+    }
+    50% {
+      opacity: 0;
+      transform: rotateY(-90deg);
+    }
+    100% {
+      opacity: 0;
+      transform: rotateY(-90deg);
+    }
+}
+/*
+.translate{
+  
+    width: 300px;
+    height: 300px;
+    perspective: 1000px;
+}
+
+.image{
+    position: relative;
+    transform-style: preserve-3d;
+    width: 100%;
+    height: 100%;
+    animation: flip 4s infinite linear;
+}
+
+.front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+
+.front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.back img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.back{
+    transform: rotateY('180deg');
+}
+
+@keyframes flip{
+    0%      {transform: rotateY('0deg');}
+    50%     {transform: rotateY('180deg');}
+    100%    {transform: rotateY('360deg');}
+}
+/*@keyframes spin {
+    from { transform: rotate(0deg);}
+    to { transform: rotate(360deg);}
+    
+}
+
+.reult1{
+    animation: spin 20s linear infinite,
+               fadeout 8s ease-in-out infinite;
+}
+
+@keyframes fadeout {
+    0%, 40%   { opacity: 1; }
+    50%, 100% { opacity: 0; } 
+}
+
+.reult2{
+    animation: spin 20s linear infinite,
+                  fadeIn 8s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+    0%, 40%   { opacity: 0; }
+    50%, 100% { opacity: 1; } 
+}
+
+*/
+
+a{
+    text-decoration: none;
+    font-style: italic;
+    color: black;
+}
+
+a:hover{
+    color: rgb(255, 117, 117);
+}
+
+
+button {
+    display: flex;
+    color: rgb(240, 240, 240);
+    padding: 12px 24px;
+    border-radius: 24px;
+    border: none;
+    font-size: 16px;
+    /*transition: transform 0.25s ease , background-color 0.25s ease;*/
+    margin-left: 25vh;
+    margin-top: 0;
+}
+
+
+button:hover{
+    color: black;
+    background: lightcyan;
+}
+
+button:active{
+    background-color: rgba(239, 236, 231, 0) ;
+   
+}
+
+
+@media screen and (max-width: 500px) {
+
+    body{
+        height: 150vh;
+    }
+    .Apropos img {
+        margin-top: 100px;
+        max-width: 150px;
+        max-height: 150px;
+        flex: 1;
+        min-width: 50px;
+        text-align: center;
+        transform: translateY(30px);
+        transition: all 0.8s ease;
+        border-radius: 10px;
+    }
+
+    .Apropos{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+    
+    }
+    .paragraphe{
+        flex: 1;
+        min-width: 30px;
+        padding: 20px;
+        transition: all 0.8s ease;
+        font-size: 12px;
+    }
+    
+    .paragraphe :hover{
+        opacity: 1;
+    }
+
+
+    a{
+        display: inline-block;
+        background-color: aliceblue;
+        color: black;
+        padding: 12px 24px;
+        border-radius: 24px;
+        text-decoration: none;
+        font-size: 16px;
+        transition: transform 0.25s ease , background-color 0.25s ease;
+        margin-top: 10px;
+        cursor: pointer;
+        margin-right: 120px;
+    }
+    
+    a{
+        text-decoration: none;
+        color: black;
+    }
+    
+    a:hover{
+        background: rgb(242, 246, 246);
+        transform: scale(1.15);
+    }
+    
+    a:active{
+        background-color: antiquewhite;
+        transform: scale(1.05);
+    }
+}
+
+
+
